@@ -258,7 +258,7 @@ Mapping findings to ATT&CK technique IDs (T1190, T1078, T1055) connects pentest 
 ---
 <div align="center">
 
-*Part of [Dark Web From The Trenches](../README.md) — Threat intelligence field notes from 6+ years of enterprise security.*
+*Part of [Dark Web From The Trenches](README.md) — Threat intelligence field notes from 6+ years of enterprise security.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dheeraj%20Kumar%20Jayaswal-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/dheerajkumarjayaswal)
 
