@@ -21,7 +21,19 @@ map, report) over **synthetic** inputs and prints the analyst output a defender 
 | [`brand-exposure-scan/`](brand-exposure-scan/) | [Brand_Protection_Enterprise.md](../Brand_Protection_Enterprise.md) | Homoglyph/typosquat + impersonation + leaked-asset scoring → capability-first exposure report |
 | [`ti-report-generator/`](ti-report-generator/) | [Pre_Engagement_TI_Report.md](../Pre_Engagement_TI_Report.md) | Graded findings → BLUF exec summary + severity/confidence legend + prioritised table + gaps → Markdown report |
 
-*(A shared OSINT→TI pipeline that chains these over a synthetic corpus, plus run_all + CI, lands in Phase 2.)*
+| [`osint-pipeline/`](osint-pipeline/) | [OSINT_To_ThreatIntel_Pipeline.md](../OSINT_To_ThreatIntel_Pipeline.md) | **Capstone:** ingest → normalize → dedupe → correlate → score → prioritise → report over one synthetic corpus |
+
+**✅ All 7 drills in — the repo's core TI/OSINT workflows + the end-to-end pipeline that chains them.**
+
+## Run every drill at once
+
+```bash
+bash labs/run_all.sh      # runs all 7 drills (PASS/FAIL), non-zero exit on any error
+```
+
+A GitHub Actions workflow ([`.github/workflows/labs.yml`](../.github/workflows/labs.yml)) runs the same
+harness on every push/PR touching `labs/`, so the drills never bit-rot. Pure Python 3 stdlib — no deps,
+no network, synthetic data only. A lab dir with a `.skip_run_all` marker is skipped.
 
 ## Conventions
 
