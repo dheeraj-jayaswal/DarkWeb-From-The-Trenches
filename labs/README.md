@@ -17,9 +17,11 @@ map, report) over **synthetic** inputs and prints the analyst output a defender 
 | [`credential-leak-triage/`](credential-leak-triage/) | [Credential_Leak_Monitoring.md](../Credential_Leak_Monitoring.md) | Scope → dedupe → hash-strength → reuse detection → risk-stratify → prioritised triage report |
 | [`ioc-to-attack/`](ioc-to-attack/) | [MITRE_ATT_CK_Field_Usage.md](../MITRE_ATT_CK_Field_Usage.md) | Extract/defang/dedupe IOCs → map behaviours to ATT&CK technique *names* (IDs flagged Unverified) |
 | [`ransomware-leaksite-monitor/`](ransomware-leaksite-monitor/) | [Ransomware_Intelligence.md](../Ransomware_Intelligence.md) | Snapshot-diff vs baseline → new-victim detection → monitored-org/vendor alerts → trend summary |
+| [`actor-profiling/`](actor-profiling/) | [Threat_Actor_Profiling.md](../Threat_Actor_Profiling.md) | Consolidate graded observations → Admiralty-style confidence + gaps (attribution kept "claimed, unverified") |
+| [`brand-exposure-scan/`](brand-exposure-scan/) | [Brand_Protection_Enterprise.md](../Brand_Protection_Enterprise.md) | Homoglyph/typosquat + impersonation + leaked-asset scoring → capability-first exposure report |
+| [`ti-report-generator/`](ti-report-generator/) | [Pre_Engagement_TI_Report.md](../Pre_Engagement_TI_Report.md) | Graded findings → BLUF exec summary + severity/confidence legend + prioritised table + gaps → Markdown report |
 
-*(More drills land as the rollout continues — actor profiling, brand-exposure scan, TI report generator —
-plus a shared OSINT→TI pipeline that chains them over a synthetic corpus.)*
+*(A shared OSINT→TI pipeline that chains these over a synthetic corpus, plus run_all + CI, lands in Phase 2.)*
 
 ## Conventions
 
