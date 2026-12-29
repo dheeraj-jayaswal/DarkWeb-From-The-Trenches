@@ -71,12 +71,12 @@ def check_domain_breaches(domain: str, api_key: str) -> Dict:
 
     if response.status_code == 200:
         breach_data = response.json()
-        
+
         # Analyse the breaches
         total_accounts = sum(
             len(accounts) for accounts in breach_data.values()
         )
-        
+
         return {
             "domain": domain,
             "status": "EXPOSED",
@@ -109,7 +109,7 @@ def check_email_breaches(email: str, api_key: str) -> Dict:
 
     url = f"https://haveibeenpwned.com/api/v3/breachedaccount/{email}"
     params = {"truncateResponse": False}
-    
+
     response = requests.get(url, headers=headers, params=params, timeout=15)
     time.sleep(1.5)  # HIBP rate limit: ~1 request per 1.5 seconds
 
@@ -156,7 +156,7 @@ def generate_exposure_report(results: List[Dict]) -> str:
     """Generate a summary exposure report"""
     exposed = [r for r in results if r["status"] == "FOUND"]
     clean = [r for r in results if r["status"] == "CLEAN"]
-    
+
     report = [
         "=" * 60,
         "CREDENTIAL EXPOSURE ASSESSMENT REPORT",
@@ -185,7 +185,7 @@ if __name__ == "__main__":
         "ceo@company.com",
         "it.helpdesk@company.com"
     ]
-    
+
     results = bulk_email_check(TARGET_EMAILS, API_KEY)
     print(generate_exposure_report(results))
 ```
@@ -231,7 +231,7 @@ curl -s "https://psbdmp.ws/api/search/$DOMAIN" | \
   2>/dev/null | tee -a "$OUTPUT"
 
 echo "" | tee -a "$OUTPUT"
-echo "=== Results saved to: $OUTPUT ===" 
+echo "=== Results saved to: $OUTPUT ==="
 ```
 
 ---
@@ -266,8 +266,8 @@ Evidence quality assessment:
   High risk:    MD5 or SHA-1 hashes (crackable in minutes)
   Medium risk:  bcrypt or Argon2 hashes (hard to crack)
   Lower risk:   Email address only, no password
-  
-  Note: bcrypt hashes are STILL a finding — they confirm the 
+
+  Note: bcrypt hashes are STILL a finding — they confirm the
   account was in a breach and weak passwords are still crackable.
   "Company@2022" cracks in seconds regardless of bcrypt.
 ```

@@ -323,7 +323,7 @@ When analysing collected intelligence for an enterprise client:
    - Is the threat actor known to target this industry?
    - Is this vulnerability in technology the client uses?
    - Is the leaked credential associated with this domain?
-   
+
    Filter ruthlessly — irrelevant TI wastes analyst time.
 
 2. TIMELINESS ASSESSMENT
@@ -332,11 +332,11 @@ When analysing collected intelligence for an enterprise client:
    - IOCs: IPs rotate frequently (>30 days old = low confidence)
    - TTPs: persist for years (MITRE ATT&CK techniques are stable)
    - Vulnerabilities: permanent until patched
-   
+
    Always note the collection date and assess decay.
 
 3. SOURCE RELIABILITY MATRIX
-   
+
    Source Type          | Reliability | Speed | Depth
    ─────────────────────────────────────────────────────
    Government advisories | High        | Slow  | Medium
@@ -352,19 +352,19 @@ When analysing collected intelligence for an enterprise client:
    High (confirmed):   Validated against multiple independent sources
    Medium (probable):  One reliable source with corroborating indicators
    Low (possible):     Single source, unverified, treat as hypothesis
-   
+
    Always include confidence level in reports.
    "The organisation's CEO email was found in a dark web forum
    (Low confidence — single source, unverified)"
 
 5. ACTION MAPPING
    Every intelligence finding should map to at least one action:
-   
+
    Credential exposure → Force password reset
    Exposed asset → Add to hardening schedule
    Active threat actor targeting sector → Test for their known TTPs
    Zero-day in client stack → Emergency patch evaluation
-   
+
    If you cannot map intelligence to an action, question its value.
 ```
 

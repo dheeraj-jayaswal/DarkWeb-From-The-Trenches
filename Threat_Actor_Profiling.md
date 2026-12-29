@@ -27,13 +27,13 @@ Capability          Infrastructure
 Four core features:
   Adversary:      Who is conducting the attack?
                   (Nation-state APT, financially motivated, hacktivist)
-  
+
   Capability:     What tools and techniques are they using?
                   (Malware families, exploitation frameworks, TTPs)
-  
+
   Infrastructure: What resources do they use?
                   (C2 servers, domains, email infrastructure, VPNs)
-  
+
   Victim:         Who are they targeting?
                   (Industry vertical, geography, organisation size, technology)
 
