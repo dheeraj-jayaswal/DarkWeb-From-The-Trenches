@@ -266,6 +266,8 @@ Pre-engagement TI (pentest):
 
 ---
 
+> 🧪 **Hands-on drills:** the **[`labs/`](labs/README.md)** directory has runnable, offline, **synthetic-data** analyst drills for these workflows (credential-leak triage, IOC→ATT&CK, ransomware DLS monitoring, actor profiling, brand exposure, TI reporting) plus an end-to-end OSINT→TI pipeline — `bash labs/run_all.sh`. Defensive and non-operational: no real source/data, no network.
+
 ## 🔗 References
 - [SpiderFoot Documentation](https://www.spiderfoot.net/documentation/)
 - [truffleHog GitHub](https://github.com/trufflesecurity/trufflehog)

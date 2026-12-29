@@ -259,6 +259,8 @@ The professional standard for dark web investigation is a one-way information fl
 
 ---
 
+> 🧪 **Hands-on drills:** the **[`labs/`](labs/README.md)** directory has runnable, offline, **synthetic-data** analyst drills for these workflows (credential-leak triage, IOC→ATT&CK, ransomware DLS monitoring, actor profiling, brand exposure, TI reporting) plus an end-to-end OSINT→TI pipeline — `bash labs/run_all.sh`. Defensive and non-operational: no real source/data, no network.
+
 ## 🔗 References
 - [Tor Project](https://www.torproject.org)
 - [Tails OS](https://tails.boum.org)

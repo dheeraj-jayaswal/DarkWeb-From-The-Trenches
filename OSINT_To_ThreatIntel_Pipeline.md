@@ -370,6 +370,10 @@ When analysing collected intelligence for an enterprise client:
 
 ---
 
+## 🧪 Hands-On — Runnable Drill (defensive, synthetic data)
+
+> ▶ **Offline pipeline drill (pure-Python, no deps, synthetic data):** **[`labs/osint-pipeline/`](labs/osint-pipeline/)** — ingest → normalize → dedupe → correlate → score → prioritise → report over one synthetic corpus (chains all the drills). Fabricated corpus with dummy `CANARY-` markers; no real source/data, no network.
+
 ## 🔗 References
 - [SANS FOR578 — Cyber Threat Intelligence](https://www.sans.org/cyber-security-courses/cyber-threat-intelligence/)
 - [MITRE ATT&CK](https://attack.mitre.org)

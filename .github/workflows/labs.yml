@@ -1,0 +1,26 @@
+name: labs
+
+# Runs the defensive TI/OSINT drills so the samples never bit-rot.
+# Pure Python 3 stdlib — no deps, no network, synthetic data only.
+
+on:
+  push:
+    paths:
+      - "labs/**"
+      - ".github/workflows/labs.yml"
+  pull_request:
+    paths:
+      - "labs/**"
+      - ".github/workflows/labs.yml"
+  workflow_dispatch: {}
+
+jobs:
+  run-drills:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run all defensive drills
+        run: bash labs/run_all.sh

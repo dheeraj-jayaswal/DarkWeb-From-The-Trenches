@@ -249,6 +249,8 @@ Mapping findings to ATT&CK technique IDs (T1190, T1078, T1055) connects pentest 
 
 ---
 
+> 🧪 **Hands-on drills:** the **[`labs/`](labs/README.md)** directory has runnable, offline, **synthetic-data** analyst drills for these workflows (credential-leak triage, IOC→ATT&CK, ransomware DLS monitoring, actor profiling, brand exposure, TI reporting) plus an end-to-end OSINT→TI pipeline — `bash labs/run_all.sh`. Defensive and non-operational: no real source/data, no network.
+
 ## 🔗 References
 - [MITRE ATT&CK Framework](https://attack.mitre.org)
 - [CISA Known Exploited Vulnerabilities](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
