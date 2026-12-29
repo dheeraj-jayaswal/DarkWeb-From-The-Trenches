@@ -397,6 +397,10 @@ An IT admin's password in a breach database is Critical. A junior analyst's pass
 
 ---
 
+## 🧪 Hands-On — Runnable Drill (defensive, synthetic data)
+
+> ▶ **Offline analyst drill (pure-Python, no deps, synthetic data):** **[`labs/credential-leak-triage/`](labs/credential-leak-triage/)** — scope → dedupe → hash-strength → cross-breach reuse → risk-stratify → prioritised triage report. Fabricated corpus with dummy `CANARY-` markers; no real source/data, no network. Teaches the analysis & reporting tradecraft, not data access.
+
 ## 🔗 References
 - [Have I Been Pwned API Documentation](https://haveibeenpwned.com/API/v3)
 - [HIBP Pwned Passwords (k-anonymity)](https://haveibeenpwned.com/API/v3#PwnedPasswords)

@@ -227,6 +227,10 @@ A heat map showing which ATT&CK techniques are vulnerable vs detected vs mitigat
 
 ---
 
+## 🧪 Hands-On — Runnable Drill (defensive, synthetic data)
+
+> ▶ **Offline analyst drill (pure-Python, no deps, synthetic data):** **[`labs/ioc-to-attack/`](labs/ioc-to-attack/)** — extract/defang/dedupe IOCs from a raw report → map behaviours to ATT&CK technique names (IDs flagged Unverified). Fabricated corpus with dummy `CANARY-` markers; no real source/data, no network. Teaches the analysis & reporting tradecraft, not data access.
+
 ## 🔗 References
 - [MITRE ATT&CK Enterprise Matrix](https://attack.mitre.org/matrices/enterprise/)
 - [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/)
