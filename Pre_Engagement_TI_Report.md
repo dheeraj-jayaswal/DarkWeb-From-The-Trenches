@@ -338,6 +338,10 @@ The pre-engagement TI report should explicitly recommend which ATT&CK techniques
 
 ---
 
+## 🧪 Hands-On — Runnable Drill (defensive, synthetic data)
+
+> ▶ **Offline analyst drill (pure-Python, no deps, synthetic data):** **[`labs/ti-report-generator/`](labs/ti-report-generator/)** — assemble graded findings → BLUF exec summary + severity/confidence legend + prioritised findings table + gaps & handling → client-ready Markdown report. Fabricated inputs with dummy `CANARY-` markers; no real source/data, no network. Teaches the analysis & reporting tradecraft, not data access.
+
 ## 🔗 References
 - [SANS CTI Summit Presentations](https://www.sans.org/cyber-security-summit/archives/)
 - [TIBER-EU Framework](https://www.ecb.europa.eu/pub/pdf/other/ecb.tiber_eu_framework.en.pdf)

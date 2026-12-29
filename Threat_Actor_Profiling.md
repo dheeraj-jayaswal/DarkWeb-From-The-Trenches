@@ -248,6 +248,10 @@ By understanding the Adversary-Capability-Infrastructure-Victim relationship, yo
 
 ---
 
+## 🧪 Hands-On — Runnable Drill (defensive, synthetic data)
+
+> ▶ **Offline analyst drill (pure-Python, no deps, synthetic data):** **[`labs/actor-profiling/`](labs/actor-profiling/)** — aggregate graded multi-source observations → consolidate TTPs/infra/targeting → Admiralty-style confidence + intelligence gaps (attribution kept 'claimed, unverified'). Fabricated inputs with dummy `CANARY-` markers; no real source/data, no network. Teaches the analysis & reporting tradecraft, not data access.
+
 ## 🔗 References
 - [MITRE ATT&CK Groups](https://attack.mitre.org/groups/)
 - [Diamond Model of Intrusion Analysis](https://www.activeresponse.org/wp-content/uploads/2013/07/diamond.pdf)

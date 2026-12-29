@@ -310,6 +310,10 @@ After identifying lookalike domains through dnstwist, recommend that the client 
 
 ---
 
+## 🧪 Hands-On — Runnable Drill (defensive, synthetic data)
+
+> ▶ **Offline analyst drill (pure-Python, no deps, synthetic data):** **[`labs/brand-exposure-scan/`](labs/brand-exposure-scan/)** — score look-alike/typosquat/homoglyph domains + impersonation handles + leaked assets → capability-first prioritised exposure report. Fabricated inputs with dummy `CANARY-` markers; no real source/data, no network. Teaches the analysis & reporting tradecraft, not data access.
+
 ## 🔗 References
 - [DNSTwist GitHub](https://github.com/elceef/dnstwist)
 - [DMARC.org Implementation Guide](https://dmarc.org/overview/)
