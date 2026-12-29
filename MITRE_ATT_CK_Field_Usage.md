@@ -1,6 +1,6 @@
 # MITRE ATT&CK in Enterprise Security — Field Usage Guide
 
-> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
+> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 10+ Years Offensive Security
 >
 > **Category:** Threat Intelligence — ATT&CK Framework Application
 >
@@ -240,7 +240,7 @@ A heat map showing which ATT&CK techniques are vulnerable vs detected vs mitigat
 ---
 <div align="center">
 
-*Part of [Dark Web From The Trenches](README.md) — Real notes from 6+ years of enterprise security.*
+*Part of [Dark Web From The Trenches](README.md) — Real notes from 10+ years of enterprise security.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dheeraj%20Kumar%20Jayaswal-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/dheerajkumarjayaswal)
 
