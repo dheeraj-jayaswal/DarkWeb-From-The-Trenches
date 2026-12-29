@@ -273,6 +273,10 @@ LockBit ransomware is deployed by dozens of different affiliates using different
 
 ---
 
+## 🧪 Hands-On — Runnable Drill (defensive, synthetic data)
+
+> ▶ **Offline analyst drill (pure-Python, no deps, synthetic data):** **[`labs/ransomware-leaksite-monitor/`](labs/ransomware-leaksite-monitor/)** — snapshot-diff vs baseline → new-victim detection → monitored-org/vendor alerts → trend summary. Fabricated corpus with dummy `CANARY-` markers; no real source/data, no network. Teaches the analysis & reporting tradecraft, not data access.
+
 ## 🔗 References
 - [RansomWatch](https://ransomwatch.telemetry.ltd)
 - [CISA Ransomware Guide](https://www.cisa.gov/stopransomware)

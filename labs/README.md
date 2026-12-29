@@ -1,0 +1,31 @@
+# 🧪 Labs — Dark Web / Threat Intelligence (defensive drills)
+
+Runnable, offline **analyst drills** that pair with the methodology write-ups — the *practical* side of
+the knowledge base. Each drill runs the **defensive data-handling tradecraft** (parse, triage, score,
+map, report) over **synthetic** inputs and prints the analyst output a defender actually produces.
+
+> ⚠️ **Defensive, synthetic, non-operational.** Every drill is **pure Python 3 stdlib**, **offline**, and
+> runs only on **fabricated data** (dummy `CANARY-` markers, fictional orgs/groups). Nothing here
+> accesses a real dark-web source, marketplace, leak site, onion address, or any real person's data, and
+> nothing performs network access. The drills teach **analysis and reporting** — the actual tradecraft —
+> **not** how to obtain the underlying data. Use only for authorised, lawful defensive work.
+
+## Index
+
+| Drill | Backs page | What you practise |
+|---|---|---|
+| [`credential-leak-triage/`](credential-leak-triage/) | [Credential_Leak_Monitoring.md](../Credential_Leak_Monitoring.md) | Scope → dedupe → hash-strength → reuse detection → risk-stratify → prioritised triage report |
+| [`ioc-to-attack/`](ioc-to-attack/) | [MITRE_ATT_CK_Field_Usage.md](../MITRE_ATT_CK_Field_Usage.md) | Extract/defang/dedupe IOCs → map behaviours to ATT&CK technique *names* (IDs flagged Unverified) |
+| [`ransomware-leaksite-monitor/`](ransomware-leaksite-monitor/) | [Ransomware_Intelligence.md](../Ransomware_Intelligence.md) | Snapshot-diff vs baseline → new-victim detection → monitored-org/vendor alerts → trend summary |
+
+*(More drills land as the rollout continues — actor profiling, brand-exposure scan, TI report generator —
+plus a shared OSINT→TI pipeline that chains them over a synthetic corpus.)*
+
+## Conventions
+
+- Each drill is a self-contained `run.py` — reads its own embedded **synthetic** corpus, prints the
+  analyst output, exits 0. No arguments, no network, no deps.
+- Dummy `CANARY-` markers throughout; fictional orgs/groups (`*.example`, `FakeLockerGrp`, …).
+- Intelligence is graded as **leads, not verdicts**: drills emphasise verification, false-positive
+  handling, and confidence. MITRE ATT&CK technique IDs are **named, not asserted** — confirm per
+  engagement and ATT&CK version.
