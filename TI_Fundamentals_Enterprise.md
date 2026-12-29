@@ -78,7 +78,7 @@ Before touching the first endpoint:
    → HIBP domain check: are employee credentials in breach databases?
    → Paste site monitoring: are credentials being shared in the wild?
    → Dark web forum search: is the organisation mentioned as a target?
-   
+
    Enterprise value: A finding like "247 company.com credentials are
    freely available in breach databases" changes the entire risk
    conversation before testing even starts.
@@ -87,7 +87,7 @@ Before touching the first endpoint:
    → Certificate transparency: what internet assets exist?
    → Shodan: what services are exposed and what versions?
    → GitHub: are internal tools, configs, or credentials in public repos?
-   
+
    Enterprise value: Finds assets the client didn't know were public.
    Often the most unexpected and valuable findings.
 
@@ -95,7 +95,7 @@ Before touching the first endpoint:
    → What threat groups target this industry/geography?
    → Has this organisation been mentioned in threat actor chatter?
    → Are there active campaigns using techniques we should test specifically?
-   
+
    Enterprise value: Tailors the engagement to the realistic threat.
    A retail client faces different adversaries than a defence contractor.
 ```
